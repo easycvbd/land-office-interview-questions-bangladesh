@@ -1,52 +1,40 @@
-# 🗺️ Land Office Interview Questions Bangladesh | ভূমি অফিস ইন্টারভিউ প্রশ্ন
+# Land Office Interview Questions Bangladesh — ভূমি অফিস ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Interview%20Questions-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+ভূমি অফিসের ভাইভায় **নামজারি, খতিয়ান, মৌজা ম্যাপ** আর **ভূমি উন্নয়ন কর**-এর মৌলিক ধারণা থেকে প্রশ্ন আসেই। এই পেজে **land office viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Land Office Interview Questions Bangladesh** by **Easy CV BD** helps land office candidates prepare for viva with sample questions and practical tips in Bangla and English.
+👉 **[লাইভ land office প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/land-office-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**ভূমি অফিস ইন্টারভিউ প্রশ্ন** — **Easy CV BD**-এর এই গাইড ভূমি অফিস প্রার্থীদের ভাইভার জন্য নমুনা প্রশ্ন ও ব্যবহারিক টিপস বাংলা ও ইংরেজিতে দেয়।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code. Sample questions only, not a full question dump.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড নেই। শুধু নমুনা প্রশ্ন, পুরো প্রশ্নের ডাম্প নয়।
+1. Introduce yourself and your district.
+2. Why do you want to work in the land office?
+3. What is mutation (namjari) of land?
+4. What is a khatian and a mouza map?
+5. How do you serve people honestly in land services?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Page | Link |
-|---|---|
-| 🗺️ Live Land Office Interview Questions | https://easycvbd.com/interview-question-generator/land-office-interview-questions.php |
-| 🎤 All Interview Categories | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+- **নামজারি** — আবেদন, শুনানি ও খতিয়ান হালনাগাদের ধাপ
+- **খতিয়ান ও মৌজা ম্যাপ** — দাগ, খতিয়ান নম্বর ও জমির পরিমাণ পড়া
+- **ভূমি উন্নয়ন কর** — কর নির্ধারণ, রশিদ ও অনলাইন সেবা
+- **নিজের জেলা ও সাম্প্রতিক বিষয়** — জেলার তথ্য ও ডিজিটাল ভূমি সেবা
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Introduce yourself and your district. | নিজের ও জেলার পরিচয় দিন। |
-| 2 | Why do you want to work in the land office? | কেন ভূমি অফিসে কাজ করতে চান? |
-| 3 | What is mutation (namjari) of land? | জমির নামজারি কী? |
-| 4 | What is a khatian and a mouza map? | খতিয়ান ও মৌজা ম্যাপ কী? |
-| 5 | How do you serve people honestly in land services? | ভূমি সেবায় মানুষকে সৎভাবে কীভাবে সেবা দেবেন? |
+- নামজারি, খতিয়ান ও ভূমি করের মৌলিক বিষয় রিভিশন দিন
+- আনুষ্ঠানিক পোশাকে ভদ্রভাবে উত্তর দিন, সব মূল সার্টিফিকেট সঙ্গে নিন
+- সততার সঙ্গে সেবা দেওয়ার বিষয়ে স্পষ্ট উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise mutation, khatian, and land tax basics. | নামজারি, খতিয়ান ও ভূমি করের মৌলিক রিভিশন দিন। |
-| Dress formally and answer politely. | আনুষ্ঠানিক পোশাক পরুন ও ভদ্রভাবে উত্তর দিন। |
-| Carry all original certificates. | সব মূল সার্টিফিকেট নিন। |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ land office category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder — visit the live page above to see the tool. / স্ক্রিনশট প্লেসহোল্ডার — টুলটি দেখতে উপরের লাইভ পেজে যান।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[Surveyor CV Format](https://github.com/easycvbd/surveyor-cv-format-bangladesh) দেখে [CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে নিন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-land office interview questions bangladesh, land office viva bd, bhumi office job interview, ভূমি অফিস ইন্টারভিউ প্রশ্ন, ভূমি অফিস ভাইভা, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, practice on the live Easy CV BD page. / হ্যাঁ, লাইভ Easy CV BD পেজে অনুশীলন করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Are these all questions? / এগুলোই কি সব প্রশ্ন? | No, sample questions only; see the live page for more. / না, শুধু নমুনা প্রশ্ন; আরও পেতে লাইভ পেজ দেখুন। |
+*Easy CV BD — land office interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
